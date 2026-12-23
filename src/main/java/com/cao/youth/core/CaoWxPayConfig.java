@@ -57,6 +57,16 @@ public class CaoWxPayConfig extends WXPayConfig {
         return "T6m9iK73b0kn9g5v426MKfHQH7X8rKwb";
     }
 
+    @Override
+    public String getNotifyUrl() {
+        return "http://a31ef7db.ngrok.io/WeChatPay/WeChatPayNotify";
+    }
+
+    @Override
+    public boolean useSandbox() {
+        return false;
+    }
+
 
 
 }

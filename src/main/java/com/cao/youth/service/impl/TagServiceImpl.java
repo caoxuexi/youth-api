@@ -3,7 +3,6 @@ package com.cao.youth.service.impl;
 import com.cao.youth.model.Tag;
 import com.cao.youth.repository.TagRepository;
 import com.cao.youth.service.TagService;
-import org.hibernate.criterion.Example;
 import org.springframework.beans.factory.annotation.Autowired;
 import org.springframework.stereotype.Service;
 

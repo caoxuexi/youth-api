@@ -41,7 +41,7 @@ public class CouponController {
     }
 
     @GetMapping("/whole_store")
-    public List<CouponPureVO> getWholeStoreCouponList(@Autowired CouponService couponService) {
+    public List<CouponPureVO> getWholeStoreCouponList() {
         List<Coupon> coupons = this.couponService.getWholeStoreCoupons();
         if (coupons.isEmpty()) {
             return Collections.emptyList();

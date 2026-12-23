@@ -11,8 +11,8 @@ package com.cao.youth.validators.related;
 import com.cao.youth.validators.TokenPassword;
 import org.springframework.util.StringUtils;
 
-import javax.validation.ConstraintValidator;
-import javax.validation.ConstraintValidatorContext;
+import jakarta.validation.ConstraintValidator;
+import jakarta.validation.ConstraintValidatorContext;
 
 public class TokenPasswordValidator implements ConstraintValidator<TokenPassword, String> {
     private Integer min;

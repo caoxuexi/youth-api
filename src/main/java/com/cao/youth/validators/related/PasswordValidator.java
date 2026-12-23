@@ -3,8 +3,8 @@ package com.cao.youth.validators.related;
 import com.cao.youth.dto.PersonDTO;
 import com.cao.youth.validators.PasswordEqual;
 
-import javax.validation.ConstraintValidator;
-import javax.validation.ConstraintValidatorContext;
+import jakarta.validation.ConstraintValidator;
+import jakarta.validation.ConstraintValidatorContext;
 
 /**
  * @author 曹学习

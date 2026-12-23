@@ -11,12 +11,13 @@ spring:
       hibernate:
         show_sql: true
         format_sql: true
-  redis:
-    localhost: localhost
-    port: 6379
-    database: 0
-    password:
-    listen-pattern: __keyevent@0__:expired
+  data:
+    redis:
+      host: localhost
+      port: 6379
+      database: 0
+      password:
+      listen-pattern: __keyevent@0__:expired
 
 rocketmq:
   consumer:

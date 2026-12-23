@@ -15,7 +15,7 @@ import org.springframework.data.redis.listener.Topic;
  */
 @Configuration
 public class MessageListenerConfiguration {
-    @Value("${spring.redis.listen-pattern}")
+    @Value("${spring.data.redis.listen-pattern}")
     public String pattern;
 
     @Bean
